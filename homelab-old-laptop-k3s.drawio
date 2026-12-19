@@ -13,7 +13,7 @@
         <!-- ===================== ACTORS ===================== -->
         <mxCell id="me" value="Me&lt;br&gt;(main laptop, Windows)" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=11;" vertex="1" parent="1">
           <mxGeometry x="190" y="100" width="30" height="60" as="geometry" />
-        </mxCell>
+        </mxCell> 
         <mxCell id="family" value="Family / Friends&lt;br&gt;(public internet)" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=11;" vertex="1" parent="1">
           <mxGeometry x="100" y="300" width="30" height="60" as="geometry" />
         </mxCell>
